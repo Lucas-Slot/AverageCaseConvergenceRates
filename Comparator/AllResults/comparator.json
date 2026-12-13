@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Comparator.AllResults.Challenge",
+  "solution_module": "Comparator.AllResults.Solution",
+  "theorem_names": [
+    "OptimalConvergenceRates.AverageCase.OptimalBounds.kostlan_raw_and_normalized_meanGap_sharp_thirtyTwo",
+    "OptimalConvergenceRates.QuarticConvergence.sphereFixedDegreeQuarticRate_lasserreError",
+    "OptimalConvergenceRates.AverageCase.liftedChoiLam_error_quartic",
+    "OptimalConvergenceRates.StretchedExponentialConvergence.stretchedExponential_hierarchy_sphere_bwNorm",
+    "OptimalConvergenceRates.AverageCase.OptimalUpperBounds.binary_form_two_squares",
+    "OptimalConvergenceRates.StretchedExponentialConvergence.sphereStretchedExponentialAmplitude_pos",
+    "OptimalConvergenceRates.StretchedExponentialConvergence.sphereStretchedExponentialDecay_pos"
+  ],
+  "definition_names": [
+    "OptimalConvergenceRates.StretchedExponentialConvergence.sphereStretchedExponentialAmplitude",
+    "OptimalConvergenceRates.StretchedExponentialConvergence.sphereStretchedExponentialDecay"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
