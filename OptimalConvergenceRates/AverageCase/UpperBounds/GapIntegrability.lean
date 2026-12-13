@@ -1,0 +1,26 @@
+import OptimalConvergenceRates.AverageCase.SphereGapRegularity
+
+/-! Compatibility names for the shared sphere gap regularity theorems. -/
+
+noncomputable section
+namespace OptimalConvergenceRates.AverageCase.UpperBounds
+
+abbrev IsFixedDegreeRepair := GapRegularity.IsFixedDegreeRepair
+alias exists_fixedDegreeRepair := GapRegularity.exists_fixedDegreeRepair
+alias coeffDist_le_card_mul_norm := GapRegularity.coeffDist_le_card_mul_norm
+alias abs_spherePolyMin_sub_le_coeffDist := GapRegularity.abs_spherePolyMin_sub_le_coeffDist
+alias difference_repair := GapRegularity.difference_repair
+alias sphereSOSFeasible_nonempty_of_repair := GapRegularity.sphereSOSFeasible_nonempty_of_repair
+alias sphereSOSFeasible_shift := GapRegularity.sphereSOSFeasible_shift
+alias abs_sSup_sphereSOSFeasible_sub_le := GapRegularity.abs_sSup_sphereSOSFeasible_sub_le
+alias sphereSOSError_nonneg_of_repair := GapRegularity.sphereSOSError_nonneg_of_repair
+alias sphereSOSError_le_coeffL1 := GapRegularity.sphereSOSError_le_coeffL1
+alias abs_sphereSOSError_sub_le := GapRegularity.abs_sphereSOSError_sub_le
+alias continuous_sphereSOSError := GapRegularity.continuous_sphereSOSError
+alias integrable_sphereSOSError_law := GapRegularity.integrable_sphereSOSError_law
+alias integrable_sphereSOSError_bwNormalize := GapRegularity.integrable_sphereSOSError_bwNormalize
+abbrev HasIntegrableGaps := GapRegularity.HasIntegrableGaps
+alias hasIntegrableGaps := GapRegularity.hasIntegrableGaps
+
+end OptimalConvergenceRates.AverageCase.UpperBounds
+end
