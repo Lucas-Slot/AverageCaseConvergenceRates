@@ -2,7 +2,9 @@
 
 This repository contains Lean 4 formalizations of four results from
 *Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations*
-by **Lorenzo Baldi, Lucas Slot, and Khazhgali Kozhasov**.
+by **Lorenzo Baldi, Khazhgali Kozhasov and Lucas Slot**.
+
+The files in this repository, including this README, were generated (semi)automatically.
 
 Development began with a full copy of Lucas Slot’s *OptimalConvergenceRates* at commit
 `8a7ad20`. This paper companion publishes selected source files from that project together
